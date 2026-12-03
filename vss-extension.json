@@ -17,7 +17,7 @@
     "IPA",
     "APK/AAB"
   ],
-  "description": "Appcircle Testing Distribution lets teams securely share Android (.apk, .aab) and iOS (.ipa) files with test groups using enterprise authentication such as SSO and LDAP.",
+  "description": "Appcircle Testing Distribution lets teams securely share Android (.apk) and iOS (.ipa) binaries with test groups using enterprise authentication such as SSO and LDAP.",
   "categories": ["Azure Pipelines"],
   "icons": {
     "default": "images/extension-icon.png"
