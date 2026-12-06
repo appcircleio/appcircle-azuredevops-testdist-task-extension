@@ -9,15 +9,19 @@
   ],
   "tags": [
     "Testing Distribution",
-    "Binary Distribution",
-    "Beta Distribution",
+    "Beta Testing",
     "Mobile",
     "iOS",
     "Android",
     "IPA",
-    "APK/AAB"
+    "APK",
+    "CI/CD",
+    "Continuous Delivery",
+    "TestFlight",
+    "Google Play",
+    "App Distribution"
   ],
-  "description": "Appcircle Testing Distribution lets teams securely share Android (.apk) and iOS (.ipa) binaries with test groups using enterprise authentication such as SSO and LDAP.",
+  "description": "Share iOS (.ipa) and Android (.apk) builds with testers from your CI/CD pipeline. Mobile beta testing without TestFlight or Google Play Internal Testing, with SSO and LDAP login.",
   "categories": ["Azure Pipelines"],
   "icons": {
     "default": "images/extension-icon.png"
